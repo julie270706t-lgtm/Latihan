@@ -80,17 +80,37 @@
                                 </select>
                             </div>
                             <div class="form-group">
+                                <label>link website / acuan referensi desain anda:</label>
+                                <p style="font-size: 0.85 rem; color: #666; margin-bottom: 8px;">
+                                    punya contoh website yang anda sukai? klik tambah jika memiliki lebih dari satu
+                                    tautan acuan.
+                                </p>
+
+                                <!-- wadah penampung elemen inputan yang ditambhakan js -->
+                                <div id="wadah-referensi">
+                                    <div class="dynamic-input-row" id="referensi-row-1">
+                                        <input type="url" name="referensi_link[]"
+                                            placeholder="[link bermasalah akan dihapus]" class="input-dynamic">
+                                    </div>
+                                </div>
+
+                                <!--tombol pemicu JavaScript TambahInputLink()-->
+                                <button type="button" class="btn-tambah" onclick="TambahInputLink()">+ Tambah link acuan
+                                    lain</button>
+                            </div>
+
+                            <div class="form-group">
                                 <label>layanan tambahan (add-ons)</label>
                                 <div class="checkbox-group">
                                     <label class="checkbox-item">
                                         <input type="checkbox" name="addons[]" id="addon_seo"
                                             value="SEO optimization">optimasi SEO on-page (+ Rp.500.000)
                                     </label>
-                                    <label class="checkbox-item">
-                                        <input type="checkbox" name="addons[]" id="addon_exspess"
+                                    <label class="checkbox-item" for="addon_seo">
+                                        <input type="checkbox" name="addons[]" id="addon_exspess delivery"
                                             value="exspess delivery">pengerjaan kilat 3 hari (+ Rp.750.000)
                                     </label>
-                                    <label class="checkbox-item">
+                                    <label class="checkbox-item" for="addons_content">
                                         <input type="checkbox" name="addons[]" id="addons_content"
                                             value="content writing">penulisan konten artikel & copuwriting (+ Rp
                                         400.000)
@@ -109,12 +129,12 @@
                         </fieldset>
                         <div class="form-action">
                             <button type="submit" class="btn-primary">kirim pemesanan sekarang</button>
-                            <button type="reset" class="btn-secondary" >bersihkan formulir</button>
+                            <button type="reset" class="btn-secondary">bersihkan formulir</button>
                         </div>
                     </form>
                 </div>
-                    <!-- Bagian Informasi dan Alamat Peta Studio -->
-                    <aside class="contact-info-card">
+                <!-- Bagian Informasi dan Alamat Peta Studio -->
+                <aside class="contact-info-card">
                     <h3>kantor & studio operasional</h3>
                     <p class="info-intro">Kunjungi Studio kami atau hubungi tim costumer support resmi</p>
                     <div class="info-item">
@@ -146,11 +166,12 @@
             </div>
         </section>
     </main>
-     <footer>
-            <div class="container">
-                <p>&copy; 2026 poliban digicraft studio - hak cipta dilindungi undang-undang.</p>
-            </div>
-        </footer>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 poliban digicraft studio - hak cipta dilindungi undang-undang.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
 </body>
 
 </html>

@@ -252,88 +252,24 @@ footer {
     font-size: 0.85rem;
 }
 
-.form fieldset {
-    border: 1px solid var(--border-color);
-    border-radius: 8px;
-    padding: 20px;
-    margin-bottom: 25px;
-    background-color: #fafafa;
-}
-
-.form-fieldset legend {
-    font-weight: bold;
-    color: var(--primary-color);
-    padding: 0 10px;
-    font-size: 1,05rem;
-}
-
-/*Penata Radio & Checkbox */
-.radio-group; .checkbox-group {
-    margin-top: 8px;
-}
-
-.inline-label {
-    display: inline-block;
-    margin-right: 20px;
-    cursor: pointer;
-    font-size: 0.95rem;
-}
-
-.checkbox-item {
-    display: block;
-    margin-bottom: 8px;
-    cursor: pointer;
-    font-size: 0.95rem;
-}
-
-/* Tombol Aksi*/
-.form-action {
-    display: flex;
-    gap: 15px;
-    margin-top: 15px;
-}
-.btn-secondary {
-    background-color: #e0e0e0;
-    color: #333333;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: bold;
-    transition: var(--transition-fast);
-}
-
-.btn-secondary:hover {
-    background-color: #d0d0d0;
-}
-
-/* Wadah Google Maps Responsif */
-.map-container {
-    border-radius: 8px;
-    overflow: hidden;
-    margin-top: 8px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
-}
-
 /* 1. WADAH DUA KOLOM (LAYOUT FORM & INFO STUDIO) */
-.contact-warapper {
+.contact-wrapper {
     display: flex;
     flex-wrap: wrap;
     gap: 30px;
     align-items: flex-start;
 }
 
-/* 2. KOLOM KIRI: KARTU FORMULIR PEMESANAN */
-.contact-from-card {
+/* 2. KOLOM KIRI : KARTU FORMULIR PEMESANAN */
+.contact-form-card {
     flex: 2 1 500px;
     background-color: var(--white);
     padding: 30px;
     border-radius: 10px;
     box-shadow: var(--shadow-soft);
-    border: 1px solid var(--border-color);
+    border: 1px solid var(--border-color); 
 }
 
-/* PENATAAN FIELDSET & LEGEND */
 .form-fieldset {
     border: 1px solid var(--border-color);
     border-radius: 8px;
@@ -349,8 +285,8 @@ footer {
     font-size: 1,05rem;
 }
 
-/* Grup Form & Label */
-.form-group{
+/* grub form & label */
+.form-group {
     margin-bottom: 18px;
 }
 
@@ -362,20 +298,21 @@ footer {
     margin-bottom: 6px;
 }
 
-.requered {
+.requeired {
     color: #e53935;
     font-weight: bold;
 }
 
-/* Penataan Input Teks, Select, Date, dan Textarea */
+/* penataan input texs,select,date,and textarep */
 .form-group input[type="text"],
 .form-group input[type="email"],
 .form-group input[type="tel"],
 .form-group input[type="date"],
 .form-group select,
 .form-group textarea {
-    width: 100px;
+    width: 100%;
     padding: 10px 14px;
+    font-family: inherit;
     font-size: 0.95rem;
     border: 1px solid var(--border-color);
     border-radius: 6px;
@@ -384,17 +321,17 @@ footer {
     transition: var(--transition-fast);
 }
 
-/* Efek Highlight saat Input Diklik/Fokus */
+/* efek highlight saat input diklik/fokus */
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
     outline: none;
     border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(0, 128, 128, 0,15);
+    box-shadow: 0 0 0 3px rgba(0, 128, 128, 0.15);
 }
 
-/* Penataan Radio Button & Checkout */
-.radio-group,
+/* penataan radio & checkbox */
+.radio-group, 
 .checkbox-group {
     margin-top: 8px;
 }
@@ -403,7 +340,7 @@ footer {
     display: inline-block;
     margin-right: 20px;
     cursor: pointer;
-    font-size: 0,95rem;
+    font-size: 0.95rem;
     color: var(--secondary-color);
 }
 
@@ -411,7 +348,7 @@ footer {
     display: block;
     margin-bottom: 8px;
     cursor: pointer;
-    font-size: 0,95rem;
+    font-size: 0.95rem;
     color: var(--secondary-color);
 }
 
@@ -421,8 +358,8 @@ footer {
     cursor: pointer;
 }
 
-/* Tombol Aksi (Kirim & Reset) */
-.form-action {
+/* tombol akal */
+.form-actions {
     display: flex;
     gap: 15px;
     margin-top: 20px;
@@ -444,8 +381,8 @@ footer {
     background-color: #d0d0d0;
 }
 
-/* KOLOM KANAN: KARTU INFORMASI STUDIO  & PETA */
-.contact-from-card {
+/* KOLOM KANAN : KASRTU INFORMASI STUDIO % PETA */
+.contact-info-card {
     flex: 1 1 320px;
     background-color: var(--primary-color);
     color: var(--white);
@@ -454,10 +391,10 @@ footer {
     box-shadow: var(--shadow-soft);
 }
 
-.contact-from-card h3 {
+.contact-info-card h3 {
     font-size: 1.35rem;
     margin-bottom: 12px;
-    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    border-bottom: 2px solid rgba(255, 255 ,255, 0.3);
     padding-bottom: 8px;
 }
 
@@ -469,7 +406,7 @@ footer {
 }
 
 .info-item {
-    margin-bottom: ;
+    margin-bottom: 18px;
 }
 
 .info-item strong {
@@ -485,16 +422,16 @@ footer {
     line-height: 1.5;
 }
 
-/* Wadah Google Maps responsif */
+/* wadah google maps responsif */
 .map-container {
     border-radius: 8px;
     overflow: hidden;
     margin-top: 10px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
-    line-height: 0; 
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    line-height: 0;
 }
 
-/* Penataan Input Dinamis pada Halaman Kontak */
+/* penataan input dinamis pada halaman kontak */
 .dynamic-input-row {
     display: flex;
     gap: 10px;
@@ -510,7 +447,7 @@ footer {
     font-size: 0.95rem;
 }
 
-/* Tombol Tambah Link */
+/* tombol tambah link */
 .btn-tambah {
     background-color: #e8f5e9;
     color: #2e7d32;
@@ -527,7 +464,7 @@ footer {
     background-color: #c8e6c9;
 }
 
-/* Tombol Hapus Baris */
+/* tombol hapus baris */
 .btn-hapus {
     background-color: #ffebee;
     color: #c62828;

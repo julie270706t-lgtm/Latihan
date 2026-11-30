@@ -25,7 +25,7 @@ function hitungEstimasi (){
 
     // validasi pemilihan paket dasar
     if (!paketSelect.value) {
-        alert("peringatan: silakan pilih salah satu paket layanan terlebih dahulu!");
+        alert("peringatan: silahkan pilih salah satu paket layanan terlebih dahulu!");
         return;
     }
     let hargaDasar = parseInt(paketSelect.value);
@@ -45,7 +45,7 @@ function hitungEstimasi (){
 let jumlahLink = 1;
 
 // fungsi menambah inputan link referensi baru
-function tambahInputLink() {
+function TambahInputLink() {
     jumlahLink++;
 
     // 1. ambil elemen wadah penampung
@@ -58,8 +58,8 @@ function tambahInputLink() {
 
     // masukkan template HTML untuk inputan baru beserta tombol hapus
     divBaru.innerHTML = `
-    <input type="url" name="referensi_link[]" placeholder="https://contoh-wibsite-acuan-$ {jumlahLink}.com" class="input-dynamic">
-    <button type="button" class="btn-hapus" onclick="hapusInputLink('$ {divBaru.id}')">Hapus</button>
+    <input type="url" name="referensi_link[]" placeholder="https://contoh-wibsite-acuan-${jumlahLink}.com" class="input-dynamic">
+    <button type="button" class="btn-hapus" onclick="hapusInputLink('${divBaru.id}')">Hapus</button>
     `;
 
     // sisipkan elemen baru ke dalam container DOM
